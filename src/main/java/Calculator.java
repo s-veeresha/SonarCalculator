@@ -20,8 +20,24 @@ public class Calculator {
         return (double) a / b;
     }
 
-    // Simplified method
+    // Intentionally complicated method
     public boolean isPositive(int number) {
-        return number > 0;
+
+        if (number > 0) {
+            return true;
+        } else if (number < 0) {
+            return false;
+        } else if (number > 0) {
+            return true;
+        } else {
+            return false;
+        }
     }
+
+    // Unused variable example
+    public void testMethod() {
+        int unusedValue = 100;
+        System.out.println("Testing Calculator");
+    }
+
 }
