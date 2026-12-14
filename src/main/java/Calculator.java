@@ -1,6 +1,4 @@
 
-
-
 public class Calculator {
 
     public int add(int a, int b) {
@@ -22,16 +20,8 @@ public class Calculator {
         return (double) a / b;
     }
 
-    // Method for SonarQube code quality demonstration
+    // Simplified method
     public boolean isPositive(int number) {
-        if (number > 0) {
-            return true;
-        } else if (number < 0) {
-            return false;
-        } else if (number > 0) {
-            return true;
-        } else {
-            return false;
-        }
+        return number > 0;
     }
 }
